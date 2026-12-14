@@ -1,5 +1,7 @@
 # Yttri Forge (`yforge`)
 
+[Telegram-канал](https://t.me/ArchTeamAI) · [X (Twitter)](https://x.com/askid_mobile)
+
 > Высокопроизводительный сервер локального инференса для моделей Qwen 3.5/3.6/3.8 и Ornith 1.0/1.5 (GGUF) на базе оптимизированного форка `candle` с поддержкой FlashAttention-2, Tensor-Core MMQ, аппаратно-ускоренного MTP (Next-N speculative decoding), непрерывного батчинга, multimodal (Vision/Video) и автоматической горячей смены моделей.
 
 > High-performance local inference server for Qwen 3.5/3.6/3.8 and Ornith 1.0/1.5 (GGUF) based on an optimized `candle` fork supporting FlashAttention-2, Tensor-Core MMQ, hardware-accelerated MTP speculative decoding, continuous batching, multimodal vision/video, and automatic hot-swapping.
